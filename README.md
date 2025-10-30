@@ -29,10 +29,10 @@ module "rocky-01" {
 	nic_list	= local.nic_list
 }
 
-output "vm_address" {
+output "address" {
 	value = module.rocky-01.address
 }
-output "vm_hostname" {
+output "hostname" {
 	value = module.rocky-01.hostname
 }
 ```
