@@ -4,7 +4,7 @@
 ```
 locals {
 	hostname	= "rocky-01"
-	disk_size	= 20000000
+	disk_size	= 20000000000 # 20GB
 	vcpu		= 2
 	memory		= 2048
 	nic_list	= [ # optional additional nics (beyond primary nic)
@@ -32,7 +32,6 @@ module "rocky-01" {
 output "vm_address" {
 	value = module.rocky-01.address
 }
-
 output "vm_hostname" {
 	value = module.rocky-01.hostname
 }
