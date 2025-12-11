@@ -52,7 +52,7 @@ resource "libvirt_domain" "vm" {
 		scsi		= "true"
 	}
 	disk {
-		url		= "http://pxe.apnex.io/rocky-96-sda.iso"
+		url		= "http://pxe.apnex.io/rocky-97-sda.iso"
 	}
 
 	# primary nic
